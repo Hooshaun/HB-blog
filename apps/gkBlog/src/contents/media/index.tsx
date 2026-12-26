@@ -41,7 +41,7 @@ function MediaContents({ books }: MediaContentsProps) {
             className="group flex flex-col overflow-hidden transition-transform duration-200 hover:-translate-y-1"
           >
             <div
-              className="relative aspect-[2/3] overflow-hidden transition-shadow duration-200 group-hover:shadow-[5px_5px_0_var(--color-accent)]"
+              className="relative aspect-[3/4] overflow-hidden transition-shadow duration-200 group-hover:shadow-[5px_5px_0_var(--color-accent)]"
               style={{
                 backgroundColor: "var(--color-bg-tertiary)",
                 border: "1px solid var(--color-border)",
@@ -51,7 +51,7 @@ function MediaContents({ books }: MediaContentsProps) {
                 src={resolveCoverUrl(book.cover)}
                 alt={book.title}
                 fill
-                className="object-contain transition-transform duration-500 group-hover:scale-[1.04]"
+                className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                 sizes="(max-width: 359px) 50vw, (max-width: 768px) 33vw, (max-width: 1024px) 25vw, 16vw"
               />
 
