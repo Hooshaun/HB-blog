@@ -1,33 +1,38 @@
 [
-  {
-    "id": "longzu-1",
-    "title": "龙族Ⅰ火之晨曦",
-    "author": "江南",
-    "rating": 0,
-    "cover": "/assets/images/longzu-1.jpg",
-    "intro": "路明非收到卡塞尔学院的录取通知书，推开新世界的大门。Hoo 排版，多看阅读器专属样式，含半透明插图。",
-    "downloadUrls": [
-      {
-        "label": "EPUB 下载（Hoo排版）",
-        "url": "https://drive.google.com/uc?id=1a61CBfa5DBWVtK9IoJ04jIfwTiMc0HVb&export=download",
-        "description": "多看阅读器优化 · 约 4MB"
-      }
-    ]
-  },
-  {
-    "id": "walden",
-    "title": "瓦尔登湖",
-    "author": "亨利·戴维·梭罗",
-    "rating": 0,
-    "cover": "/assets/images/lake.jpg",
-    "intro": "梭罗在湖边住了两年多。他记录木屋的花费、冰层的变化，也把一天里真正想做的事情写下来。"
-  },
-  {
-    "id": "little-prince",
-    "title": "小王子",
-    "author": "安托万·德·圣埃克苏佩里",
-    "rating": 0,
-    "cover": "/assets/images/night.jpg",
-    "intro": "一位飞行员在沙漠中遇见了一个远道而来的孩子。孩子讲起一朵玫瑰、几颗行星和一只狐狸。"
-  }
+ {
+  "id": "longzu-1",
+  "title": "龙族Ⅰ火之晨曦",
+  "author": "江南",
+  "rating": 0,
+  "cover": "/assets/images/longzu-1.jpg",
+  "intro": "路明非收到卡塞尔学院的录取通知书，推开新世界的大门。Hoo 排版，多看阅读器专属样式，含半透明插图。",
+  "downloadUrls": [
+   {
+    "label": "EPUB 下载（Hoo排版）",
+    "url": "https://drive.google.com/uc?id=1a61CBfa5DBWVtK9IoJ04jIfwTiMc0HVb&export=download",
+    "description": "多看阅读器优化 · 约 4MB"
+   },
+   {
+    "label": "蓝奏云下载",
+    "url": "https://hooshaun.lanzov.com/iw5t04dmso2j",
+    "description": "蓝奏云分流"
+   }
+  ]
+ },
+ {
+  "id": "walden",
+  "title": "瓦尔登湖",
+  "author": "亨利·戴维·梭罗",
+  "rating": 0,
+  "cover": "/assets/images/lake.jpg",
+  "intro": "梭罗在湖边住了两年多。他记录木屋的花费、冰层的变化，也把一天里真正想做的事情写下来。"
+ },
+ {
+  "id": "little-prince",
+  "title": "小王子",
+  "author": "安托万·德·圣埃克苏佩里",
+  "rating": 0,
+  "cover": "/assets/images/night.jpg",
+  "intro": "一位飞行员在沙漠中遇见了一个远道而来的孩子。孩子讲起一朵玫瑰、几颗行星和一只狐狸。"
+ }
 ]
