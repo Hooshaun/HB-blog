@@ -1,5 +1,20 @@
 [
   {
+    "id": "longzu-1",
+    "title": "龙族Ⅰ火之晨曦",
+    "author": "江南",
+    "rating": 0,
+    "cover": "/assets/images/longzu-1.jpg",
+    "intro": "路明非收到卡塞尔学院的录取通知书，推开新世界的大门。Hoo 排版，多看阅读器专属样式，含半透明插图。",
+    "downloadUrls": [
+      {
+        "label": "EPUB 下载（Hoo排版）",
+        "url": "https://drive.google.com/uc?id=1a61CBfa5DBWVtK9IoJ04jIfwTiMc0HVb&export=download",
+        "description": "多看阅读器优化 · 约 4MB"
+      }
+    ]
+  },
+  {
     "id": "walden",
     "title": "瓦尔登湖",
     "author": "亨利·戴维·梭罗",
