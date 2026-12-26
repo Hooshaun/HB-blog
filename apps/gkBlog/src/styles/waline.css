@@ -1,41 +1,41 @@
 /* Waline 评论区自定义样式 — 统一 CSS 变量体系 */
 
 #gkblog-waline {
-  --waline-theme-color: var(--color-accent, #BF6B3A);
-  --waline-active-color: var(--color-accent-hover, #9A5028);
+  --waline-theme-color: var(--color-accent, #111111);
+  --waline-active-color: var(--color-accent-hover, #000000);
   --waline-font-size: 0.95rem;
-  --waline-color: var(--color-text-primary, #2C2416);
+  --waline-color: var(--color-text-primary, #111111);
   --waline-bg-color: transparent;
-  --waline-bg-color-light: var(--color-bg-secondary, #FDF9F2);
-  --waline-bg-color-hover: var(--color-bg-tertiary, #F6F0E6);
-  --waline-border-color: var(--color-border, #E6DDD0);
-  --waline-disable-bg-color: var(--color-bg-tertiary, #F6F0E6);
-  --waline-disable-color: var(--color-text-muted, #A09488);
-  --waline-light-grey: var(--color-text-muted, #A09488);
-  --waline-dark-grey: var(--color-text-primary, #2C2416);
-  --waline-info-bg-color: var(--color-accent-subtle, #FFF5EB);
-  --waline-info-color: var(--color-text-tertiary, #7A7066);
-  --waline-warning-color: var(--color-error, #C2544A);
-  --waline-warning-bg-color: var(--color-accent-subtle, #FFF5EB);
+  --waline-bg-color-light: var(--color-bg-secondary, #F5F5F5);
+  --waline-bg-color-hover: var(--color-bg-tertiary, #EEEEEE);
+  --waline-border-color: var(--color-border, #E0E0E0);
+  --waline-disable-bg-color: var(--color-bg-tertiary, #EEEEEE);
+  --waline-disable-color: var(--color-text-muted, #999999);
+  --waline-light-grey: var(--color-text-muted, #999999);
+  --waline-dark-grey: var(--color-text-primary, #111111);
+  --waline-info-bg-color: var(--color-accent-subtle, #F0F0F0);
+  --waline-info-color: var(--color-text-tertiary, #666666);
+  --waline-warning-color: var(--color-error, #111111);
+  --waline-warning-bg-color: var(--color-accent-subtle, #F0F0F0);
   --waline-avatar-size: 2.5rem;
   --waline-border: 1px solid var(--waline-border-color);
   --waline-box-shadow: none;
 }
 
 .dark #gkblog-waline {
-  --waline-color: var(--color-text-primary, #EDE8E0);
+  --waline-color: var(--color-text-primary, #F5F5F5);
   --waline-bg-color: transparent;
-  --waline-bg-color-light: var(--color-bg-secondary, #24211C);
-  --waline-bg-color-hover: var(--color-bg-tertiary, #2E2A24);
-  --waline-border-color: var(--color-border, #302B24);
-  --waline-disable-bg-color: var(--color-bg-tertiary, #2E2A24);
-  --waline-disable-color: var(--color-text-muted, #787066);
-  --waline-light-grey: var(--color-text-muted, #787066);
-  --waline-dark-grey: var(--color-text-primary, #EDE8E0);
-  --waline-info-bg-color: var(--color-accent-subtle, #332820);
-  --waline-info-color: var(--color-text-tertiary, #9E968A);
-  --waline-warning-color: var(--color-error, #D07068);
-  --waline-warning-bg-color: var(--color-accent-subtle, #332820);
+  --waline-bg-color-light: var(--color-bg-secondary, #141414);
+  --waline-bg-color-hover: var(--color-bg-tertiary, #1E1E1E);
+  --waline-border-color: var(--color-border, #2A2A2A);
+  --waline-disable-bg-color: var(--color-bg-tertiary, #1E1E1E);
+  --waline-disable-color: var(--color-text-muted, #888888);
+  --waline-light-grey: var(--color-text-muted, #888888);
+  --waline-dark-grey: var(--color-text-primary, #F5F5F5);
+  --waline-info-bg-color: var(--color-accent-subtle, #1E1E1E);
+  --waline-info-color: var(--color-text-tertiary, #AAAAAA);
+  --waline-warning-color: var(--color-error, #FFFFFF);
+  --waline-warning-bg-color: var(--color-accent-subtle, #1E1E1E);
 }
 
 /* ========================================
@@ -207,7 +207,7 @@
 #gkblog-waline .wl-btn.primary {
   border: 1px solid var(--waline-theme-color);
   background-color: var(--waline-theme-color);
-  color: #fff;
+  color: var(--color-paper);
 }
 
 #gkblog-waline .wl-btn.primary:hover,

@@ -1620,18 +1620,18 @@
   .post-footer-toolbar__cell--solid {
     border-color: var(--color-accent);
     background-color: var(--color-accent);
-    color: #fff;
+    color: var(--color-paper);
   }
 
   .post-footer-toolbar__cell--solid .post-footer-toolbar__icon {
-    color: #fff;
+    color: var(--color-paper);
     opacity: 1;
   }
 
   .post-footer-toolbar__cell--solid:hover {
     border-color: var(--color-accent-hover);
     background-color: var(--color-accent-hover);
-    color: #fff;
+    color: var(--color-paper);
   }
 
   .post-footer-next {

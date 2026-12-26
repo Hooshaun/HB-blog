@@ -75,45 +75,45 @@
   }
 }
 
-/* 热力图色阶：报纸朱红套印，从纸面到满版油墨 */
+/* 热力图色阶：灰阶，从浅灰到纯黑（暗色反转） */
 .heatmap_day_level_0 {
-  background-color: #e7e1d0;
+  background-color: #EEEEEE;
 }
 
 .dark .heatmap_day_level_0 {
-  background-color: #2a251c;
+  background-color: #1E1E1E;
 }
 
 .heatmap_day_level_1 {
-  background-color: #f0c1b2;
+  background-color: #CCCCCC;
 }
 
 .dark .heatmap_day_level_1 {
-  background-color: #552619;
+  background-color: #333333;
 }
 
 .heatmap_day_level_2 {
-  background-color: #e8927c;
+  background-color: #999999;
 }
 
 .dark .heatmap_day_level_2 {
-  background-color: #86351f;
+  background-color: #555555;
 }
 
 .heatmap_day_level_3 {
-  background-color: #d95f40;
+  background-color: #555555;
 }
 
 .dark .heatmap_day_level_3 {
-  background-color: #b94525;
+  background-color: #AAAAAA;
 }
 
 .heatmap_day_level_4 {
-  background-color: #c0341d;
+  background-color: #111111;
 }
 
 .dark .heatmap_day_level_4 {
-  background-color: #e4674a;
+  background-color: #FFFFFF;
 }
 
 .heatmap_tooltip {
@@ -189,7 +189,7 @@
 
 /* 标签名：浅色主题用深墨块，暗色主题反转为抬升底色，保证文字始终可读 */
 .tag-cloud-tag {
-  background-color: #25211a;
+  background-color: #111111;
   color: var(--color-paper);
 }
 

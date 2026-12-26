@@ -281,9 +281,9 @@
   @apply h-2.5 w-2.5 rounded-full;
 }
 
-.mdx-code__toolbar-dots span:nth-child(1) { background: #D4A0A0; }
-.mdx-code__toolbar-dots span:nth-child(2) { background: #D4C090; }
-.mdx-code__toolbar-dots span:nth-child(3) { background: #A0C0A0; }
+.mdx-code__toolbar-dots span:nth-child(1) { background: #999999; }
+.mdx-code__toolbar-dots span:nth-child(2) { background: #BBBBBB; }
+.mdx-code__toolbar-dots span:nth-child(3) { background: #777777; }
 
 .mdx-code__toolbar-label {
   @apply truncate text-xs font-medium;
@@ -359,9 +359,9 @@
   background-color: var(--color-bg-tertiary);
 }
 
-.mdx-callout--info { border-left: 2px solid #5B8CBE !important; }
-.mdx-callout--warning { border-left: 2px solid #C29A3A !important; }
-.mdx-callout--danger { border-left: 2px solid #C2544A !important; }
+.mdx-callout--info { border-left: 2px solid #999999 !important; }
+.mdx-callout--warning { border-left: 2px solid #666666 !important; }
+.mdx-callout--danger { border-left: 2px solid #111111 !important; }
 .mdx-callout--tip { border-left: 2px solid var(--color-accent) !important; }
 
 .mdx-callout__header {
@@ -390,11 +390,11 @@
    Diff 代码差异
    ======================================== */
 
-.diff-add { background-color: #ECF5E8; color: #5A7A4A; }
-.diff-remove { background-color: #F9E8E6; color: #B84A40; }
+.diff-add { background-color: #EEEEEE; color: #111111; }
+.diff-remove { background-color: #F5F5F5; color: #666666; }
 
-.dark .diff-add { background-color: #2D3A26; color: #8CB880; }
-.dark .diff-remove { background-color: #3A2424; color: #D08880; }
+.dark .diff-add { background-color: #2A2A2A; color: #F5F5F5; }
+.dark .diff-remove { background-color: #1E1E1E; color: #AAAAAA; }
 
 /* ========================================
    响应式

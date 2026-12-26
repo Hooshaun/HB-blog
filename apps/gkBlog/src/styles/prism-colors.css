@@ -1,16 +1,16 @@
 :root {
-  --prism-color-background: #FCFAF5;
+  --prism-color-background: #F5F5F5;
 
-  --prism-color-base-primary: #4A4036;
-  --prism-color-base-secondary: #8A7E72;
+  --prism-color-base-primary: #333333;
+  --prism-color-base-secondary: #888888;
 
-  --prism-color-function: #8B5E3C;
-  --prism-color-keyword: #C2584A;
-  --prism-color-number: #8B5E3C;
-  --prism-color-string: #6B8E5A;
-  --prism-color-tag: #5B7C8A;
-  --prism-color-parameter: #C2843A;
-  --prism-color-property-access: #7B6B5A;
+  --prism-color-function: #111111;
+  --prism-color-keyword: #000000;
+  --prism-color-number: #555555;
+  --prism-color-string: #444444;
+  --prism-color-tag: #666666;
+  --prism-color-parameter: #777777;
+  --prism-color-property-access: #555555;
 
   --prism-color-comment: var(--prism-color-base-secondary);
   --prism-color-property: var(--prism-color-base-primary);
@@ -18,18 +18,18 @@
 }
 
 .dark {
-  --prism-color-background: #1D1A16;
+  --prism-color-background: #141414;
 
-  --prism-color-base-primary: #D8D0C4;
-  --prism-color-base-secondary: #8A8074;
+  --prism-color-base-primary: #DDDDDD;
+  --prism-color-base-secondary: #888888;
 
-  --prism-color-function: #D0A878;
-  --prism-color-keyword: #E08880;
-  --prism-color-number: #D0A878;
-  --prism-color-string: #90B878;
-  --prism-color-tag: #80B0C8;
-  --prism-color-parameter: #D8A858;
-  --prism-color-property-access: #B8A898;
+  --prism-color-function: #FFFFFF;
+  --prism-color-keyword: #F5F5F5;
+  --prism-color-number: #CCCCCC;
+  --prism-color-string: #BBBBBB;
+  --prism-color-tag: #AAAAAA;
+  --prism-color-parameter: #999999;
+  --prism-color-property-access: #CCCCCC;
 
   --prism-color-comment: var(--prism-color-base-secondary);
   --prism-color-property: var(--prism-color-base-primary);
