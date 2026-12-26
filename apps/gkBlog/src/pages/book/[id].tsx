@@ -202,7 +202,7 @@ function MediaDetail({ book }: MediaDetailProps) {
                 width={320}
                 height={480}
                 priority
-                className="aspect-[2/3] w-full object-cover"
+                className="h-auto w-full object-contain"
               />
               {effectiveRating > 0 && (
                 <div className="book-rating-stamp">
